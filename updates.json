@@ -1,5 +1,5 @@
 {
-  "notes": "Close Oak after downloading, then run Setup once. Future updates use Update and restart.",
-  "url": "https://github.com/oakbrowserofficial/OakBrowser-Releases/releases/download/v0.5.3/OakBrowser-win-Setup.exe",
-  "version": "0.5.3"
+  "url": "https://github.com/oakbrowserofficial/OakBrowser-Releases/releases/download/v0.5.4/OakBrowser-win-Setup.exe",
+  "version": "0.5.4",
+  "notes": "Close Oak after downloading, then run Setup once. Future updates use Update and restart."
 }
