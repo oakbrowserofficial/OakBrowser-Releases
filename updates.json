@@ -1,5 +1,5 @@
 {
-  "version": "0.5.2",
-  "url": "https://github.com/oakbrowserofficial/OakBrowser-Releases/releases/download/v0.5.2/OakBrowser-0.5.2-Windows.zip",
-  "notes": "Oak Browser 0.5.2 Early Access. Download the Windows ZIP, extract all files, and open OakBrowser.exe."
+  "notes": "Close Oak after downloading, then run Setup once. Future updates use Update and restart.",
+  "url": "https://github.com/oakbrowserofficial/OakBrowser-Releases/releases/download/v0.5.3/OakBrowser-win-Setup.exe",
+  "version": "0.5.3"
 }
