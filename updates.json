@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
-  "notes": "Oak Browser 0.7 Early Access. Run Setup for in-app updates, or extract the portable ZIP from GitHub.",
-  "url": "https://github.com/oakbrowserofficial/OakBrowser-Releases/releases/download/v0.7.0/OakBrowser-win-Setup.exe"
+  "notes": "Oak Browser 0.8 Early Access adds HTTPS-only mode, optional temporary site data, faster filtering and updated search controls.",
+  "version": "0.8.0",
+  "url": "https://github.com/oakbrowserofficial/OakBrowser-Releases/releases/download/v0.8.0/OakBrowser-win-Setup.exe"
 }
