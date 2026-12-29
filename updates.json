@@ -1,5 +1,5 @@
 {
-  "url": "https://github.com/oakbrowserofficial/OakBrowser-Releases/releases/download/v0.9.0/OakBrowser-win-Setup.exe",
-  "version": "0.9.0",
-  "notes": "Oak Browser 0.9 Early Access shows the correct update option for installed and portable copies. Run Setup once to enable updates that restart Oak."
+  "url": "https://github.com/oakbrowserofficial/OakBrowser-Releases/releases/download/v1.0.0/OakBrowser-win-Setup.exe",
+  "notes": "Oak Browser 1.0 Official Release adds a new logo, 15 ASCII backgrounds, Oblock, privacy improvements and safer downloads.",
+  "version": "1.0.0"
 }
